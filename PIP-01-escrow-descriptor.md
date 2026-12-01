@@ -144,6 +144,8 @@ The initial escrow type identifiers are:
   - network-generic; `networks` declares the supported networks
 - `cashu_escrow`
   - `networks` MUST include `cashu`
+- `fedimint_escrow`
+  - `networks` MUST include `fedimint`
 
 These identifiers communicate mechanism compatibility only. Subtype operations, reference formats, funding rules, timeouts, dispute behavior, and settlement mechanics belong to the referenced service schema or the selected coordination profile.
 
